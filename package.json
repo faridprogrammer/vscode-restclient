@@ -79,6 +79,11 @@
         "category": "Rest Client"
       },
       {
+        "command": "rest-client.run-all-requests-sequentialy",
+        "title": "Run all requests sequentially",
+        "category": "Rest Client"
+      },
+      {
         "command": "rest-client.rerun-last-request",
         "title": "Rerun Last Request",
         "category": "Rest Client"
